@@ -1,0 +1,93 @@
+{
+  "status": "READY_FOR_SUBMISSION_REVIEW",
+  "submission_ready": true,
+  "qc_decision": {
+    "before": "Rework (batch)",
+    "after": "Release",
+    "scope": "checked sample only; structural state audit + 399 viewed source frames + 12 images and 18 fixed event opportunities; no product/gold accuracy claim"
+  },
+  "review_log": {
+    "rows": 14,
+    "fixed": 12,
+    "false_positive": 2,
+    "confirmed": 0,
+    "unresolved": 0,
+    "original_chung_rows_preserved": 8,
+    "new_reviewer": "TV-B / Codex local audit requested by Tra"
+  },
+  "qc_form": {
+    "expected_rows": 54,
+    "provided_rows": 54,
+    "failed_rows": 0
+  },
+  "baseline_reconciliation": {
+    "resolved": true,
+    "raw_before_unchanged": true,
+    "actual_missing_before_points": 8,
+    "original_before_state_error_basis_corrected": 19,
+    "before_point_errors": 135,
+    "before_event_opportunity_errors": 2,
+    "per_unit_evidence_files": [
+      "state_review_units.csv",
+      "landmark_review_units.csv",
+      "event_review_units.csv"
+    ]
+  },
+  "after_corrections": {
+    "c3_saved_and_exported_from_cvat": true,
+    "semantic_roundtrip_match": true,
+    "manual_errors_remaining_in_checked_units": 0,
+    "full_point_coverage": 600,
+    "landmark_images": 12,
+    "states": 1440,
+    "events_exported": 5
+  },
+  "automatic_check": {
+    "before": {
+      "blocker": 0,
+      "error": 5,
+      "review": 2
+    },
+    "after": {
+      "blocker": 0,
+      "error": 0,
+      "review": 2
+    },
+    "remaining_review_flags": "Two original TV-D false_positive partial-end flags preserved"
+  },
+  "reproducibility": {
+    "clips_and_frame_map_original_package": true,
+    "c3_named_task_level_exports": true,
+    "assignments_required": false,
+    "replayed_without_assignments": true,
+    "agreement_unchanged": true
+  },
+  "privacy": {
+    "annotations_only_zip_count": 14,
+    "media_in_submission": false,
+    "credentials_in_submission": false,
+    "account_metadata_cleaned": true
+  },
+  "regression": {
+    "preflight_off": {
+      "checks": 24,
+      "fail": 0,
+      "warn": 0
+    },
+    "pytest": {
+      "passed": 84,
+      "skipped": 1,
+      "seconds": 3.58
+    },
+    "demo_offline": "PASS",
+    "demo_run": "20261207T152637Z-rehearse-offline",
+    "live_demo_not_run": true
+  },
+  "publication": {
+    "committed": false,
+    "pushed": false,
+    "tagged": false,
+    "lms_submitted": false
+  },
+  "reference_note": "Original human TV-D decisions plus direct local source review by Codex for TV-B; new findings not signed as Chung. No original LaPa labels, hidden gold or renderer used."
+}

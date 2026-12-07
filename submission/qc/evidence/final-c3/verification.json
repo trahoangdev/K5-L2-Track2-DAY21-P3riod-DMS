@@ -1,0 +1,58 @@
+{
+  "verified": true,
+  "scope": "latest c3 state ZIP and complete after integration",
+  "reviewer_requested_fix": {
+    "frames_140_141": {
+      "eye_left": "half",
+      "eye_right": "half",
+      "eye": "half"
+    },
+    "eyes_closed_event_false_frames": [
+      125,
+      141
+    ],
+    "true_closed_run": [
+      125,
+      139
+    ],
+    "false_eyes_closed_event_on_short_run": true
+  },
+  "source_zip_sha256": "5ca2184a3bd0307fcaf35bc0307a265be9d805ff52d03d23edb32941d096f33b",
+  "after_coverage": {
+    "states": 1440,
+    "images": 12,
+    "landmark_points": 600,
+    "events": 5,
+    "not_exported": {
+      "clips": [],
+      "images": []
+    }
+  },
+  "automatic_check": {
+    "blocker": 0,
+    "error": 0,
+    "review": 2
+  },
+  "remaining_issue_ids": [
+    "EVENT_DURATION-e86fe7f212",
+    "EVENT_DURATION-bdbab9a9af"
+  ],
+  "remaining_flags_already_adjudicated_false_positive": true,
+  "agreement": {
+    "event_f1": 1.0,
+    "state_frame_error_rate": 0.0,
+    "landmarks_within_tolerance": 143,
+    "landmark_points_expected": 150,
+    "nme": 0.008393670745102551
+  },
+  "review_log_statuses": {
+    "fixed": 5,
+    "false_positive": 2,
+    "confirmed": 1
+  },
+  "reviewer_followup": "TV-D to confirm latest correction and change EVENT_DURATION-f23ccf6ed2 from confirmed to fixed with latest export evidence. Integration did not alter reviewer statuses.",
+  "qc_finalization": "Await latest reviewer closure and current QC YAML/form from TV-C; no Release decision fabricated.",
+  "reproducibility_note": "Latest c3 input is a job-level CVAT XML without task name; job 1 mapping to c3 was verified from previous c3 task export segments and exact label delta, recorded in data/manifests/assignments.csv. Include this mapping with submission manifests and replay instructions, or obtain equivalent task-level c3 export before final submission.",
+  "originals_and_before_preserved": true,
+  "cvat_writes": false
+}

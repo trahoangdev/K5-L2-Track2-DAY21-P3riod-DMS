@@ -1,0 +1,56 @@
+layers:
+- name: A_state_frames
+  sample_n: 1429
+  confirmed_errors: 19
+- name: A_landmark_points
+  sample_n: 600
+  confirmed_errors: 135
+  systemic: true
+- name: B_events
+  sample_n: 18
+  confirmed_errors: 2
+  critical_unresolved: 0
+permission_ok: true
+reference_ok: true
+guideline_ok: true
+coverage_ok: true
+review_complete: true
+release_max: 0.05
+partial_max: 0.1
+notes:
+- 'SCOPE: all g03 clips, 12 landmark images; educational checked-sample QC, not product
+  accuracy or hidden gold evaluation.'
+- 'A_state_frames: 1429 visible frame units checked for schema/aggregate/reason consistency;
+  11 outside frames checked separately and excluded from this rate. Source video visual
+  sample: 399 frames spanning every labeled run and boundaries, not an exhaustive
+  visual check of 1440 frames.'
+- 'A_landmark_points: 12 expected images x 50 IDs = 600 units, including 8 missing
+  before points. One point counted once for any side/visibility/missing-ID defect.
+  Four c3 groups at 0 before are a separate systemic defect, not 200 invented point
+  errors.'
+- 'B_events: 18 fixed event-review opportunities listed in event_review_units.csv,
+  including positive, negative, unknown and pending boundary cases. Each interval
+  is counted once if event attributes contradict source/guideline. Exported positive/pending
+  interval counts (6 before, 5 after) are not the QC denominator.'
+- 'REFERENCE: original TV-D Chung decisions for 8 historical flags, independent c1
+  overlap, and direct local pixel inspection by Codex supporting TV-B at the user
+  request, recorded in visual_review.json. New findings are not attributed to Chung.
+  No group gold, renderer recipe or original LaPa landmark labels used.'
+- Baseline is exports/before preserved by TV-B, not the different before ZIPs referenced
+  by the original TV-C YAML. Actual missing c3r moitrong IDs=8; original c3 event
+  125-141 contains half at 140-141. The intermediate 15-frame duration flag remains
+  historical evidence only.
+- Visible ±5px and occluded ±20px used as visual review tolerances for synthetic images;
+  real-image points visually reviewed without original LaPa reference. Appropriate
+  outside labels under opaque occluders are not QC label errors; grading of LaPa position
+  may still count outside as incorrect. No LaPa accuracy figure asserted.
+- 'C1 overlap agreement: 143/150 in tolerance, NME 0.008393670745102551, event F1=1,
+  frame disagreement=0. These are agreement, not confirmed QC errors or accuracy.'
+- After label edits must be saved on CVAT and re-exported task-level before candidate
+  review_complete can be true.
+- 'SOURCE ZIP day21-g03-landmark-g03-c1.zip: SHA256=2502a6eb75c8b93c93405118da39275b251308becd45a0363aa21875c41f46ec'
+- 'SOURCE ZIP day21-g03-landmark-g03-c2.zip: SHA256=5b362dd589fcf4df1291ca6d526e52cb4fb1ab05de72ce74883394053c3cf486'
+- 'SOURCE ZIP day21-g03-landmark-g03-c3.zip: SHA256=6707673b09d64db70d90145be83f3e5188e16051616cb78fb7bd90886fc7fa4e'
+- 'SOURCE ZIP day21-g03-state-g03-c1.zip: SHA256=8098f005fe8f71db6392ab70f934fe7c95205075bd6b4aed5d46bedee58fbe13'
+- 'SOURCE ZIP day21-g03-state-g03-c2.zip: SHA256=f881d604cb81b4a370beb4e5c29aaf1e76d93ce3468974b751d78deb139266ce'
+- 'SOURCE ZIP day21-g03-state-g03-c3.zip: SHA256=5cf926ec3474b7a4da6a589c02a3bc57ff082b4f0cd3d8af8f92d2cbab0e8e2a'
