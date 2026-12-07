@@ -54,7 +54,7 @@ python -m dms_lab compare --ref "$r/after" --pred "$r/overlap" --intersect --out
 python -m dms_lab qc --input submission/qc/qc_input_after.yaml --before submission/qc/qc_input_before.yaml --out "$r/qc_summary.json"
 ```
 
-Đầu ra QC tái lập before=Rework (batch), after=Release trên mẫu đã kiểm. Không chạy form-template đè lên phiếu đã điền. Artifact manifest ghi SHA của các tệp. Bộ bài nộp đã được commit trên nhánh `feat/tv-b-c2-pipeline`; các nhánh TV-A, TV-D và TV-C đã merge tại `3583292`. Repo chính thức: https://github.com/trahoangdev/K5-L2-Track2-DAY21-P3riod-DMS. Nhánh đang được đồng bộ lên GitHub; trạng thái push đã quan sát được ghi trong `qc/input_validation.json`. Tag `day21-submission` và nộp link LMS là các bước nộp chính thức còn lại.
+Đầu ra QC tái lập before=Rework (batch), after=Release trên mẫu đã kiểm. Không chạy form-template đè lên phiếu đã điền. Artifact manifest ghi SHA của các tệp. Bộ bài nộp đã được commit trên nhánh `feat/tv-b-c2-pipeline`; các nhánh TV-A, TV-D và TV-C đã merge tại `3583292`. Repo chính thức: [fork public của nhóm](https://github.com/trahoangdev/K5-L2-Track2-DAY21-P3riod-DMS). [Nhánh TV-B](https://github.com/trahoangdev/K5-L2-Track2-DAY21-P3riod-DMS/tree/feat/tv-b-c2-pipeline) đã được push lên GitHub và xác minh SHA trên remote; bằng chứng trạng thái nằm trong `qc/input_validation.json`. Tag `day21-submission` và nộp link LMS là các bước nộp chính thức còn lại.
 
 ## Đóng góp
 
