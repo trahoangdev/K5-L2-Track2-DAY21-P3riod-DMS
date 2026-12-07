@@ -84,10 +84,15 @@
     "live_demo_not_run": true
   },
   "publication": {
-    "committed": false,
+    "committed": true,
     "pushed": false,
     "tagged": false,
-    "lms_submitted": false
+    "lms_submitted": false,
+    "repository": "https://github.com/trahoangdev/K5-L2-Track2-DAY21-P3riod-DMS",
+    "branch": "feat/tv-b-c2-pipeline",
+    "submission_commit": "b75cfcc372c11c3e38ddbd80ce4a4f20b182a83c",
+    "integration_merge_commit": "3583292dd45f26577e881a73b1318421bd68cd92",
+    "push_status": "not_yet_observed; will be updated after remote verification"
   },
   "reference_note": "Original human TV-D decisions plus direct local source review by Codex for TV-B; new findings not signed as Chung. No original LaPa labels, hidden gold or renderer used."
 }
