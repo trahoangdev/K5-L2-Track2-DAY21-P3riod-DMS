@@ -2,8 +2,8 @@
 
 - **Repo nhóm:** [K5-L2-Track2-DAY21-P3riod-DMS](https://github.com/trahoangdev/K5-L2-Track2-DAY21-P3riod-DMS).
 - **Gói dữ liệu:** `day21-g03`, tài xế `drv-g03`; 3 video × 480 frame và 12 ảnh landmark × 50 điểm.
-- **Nhánh tích hợp:** [feat/tv-b-c2-pipeline](https://github.com/trahoangdev/K5-L2-Track2-DAY21-P3riod-DMS/tree/feat/tv-b-c2-pipeline), đã commit/push và merge các nhánh TV-A, TV-C, TV-D.
-- **Tag nộp bài:** `day21-submission` — chưa tạo; nhóm trưởng còn bước nộp link fork có tag lên LMS theo `SUBMISSION.md`.
+- **Nhánh chốt bài:** [main](https://github.com/trahoangdev/K5-L2-Track2-DAY21-P3riod-DMS/tree/main), đã tích hợp nhánh TV-B và đầy đủ lịch sử TV-A, TV-C, TV-D.
+- **Tag nộp bài:** [day21-submission](https://github.com/trahoangdev/K5-L2-Track2-DAY21-P3riod-DMS/tree/day21-submission), trỏ commit chốt trên main. Nhóm trưởng nộp link fork có tag lên LMS theo `SUBMISSION.md`.
 
 ## 1. Phiên bản công cụ và guideline
 

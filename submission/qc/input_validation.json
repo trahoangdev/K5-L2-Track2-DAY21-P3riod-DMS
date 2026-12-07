@@ -86,16 +86,21 @@
   "publication": {
     "committed": true,
     "pushed": true,
-    "tagged": false,
+    "tagged": true,
     "lms_submitted": false,
     "repository": "https://github.com/trahoangdev/K5-L2-Track2-DAY21-P3riod-DMS",
-    "branch": "feat/tv-b-c2-pipeline",
+    "branch": "main",
     "submission_commit": "b75cfcc372c11c3e38ddbd80ce4a4f20b182a83c",
     "integration_merge_commit": "3583292dd45f26577e881a73b1318421bd68cd92",
     "push_status": "verified_remote_branch",
     "verified_pushed_ancestor": "8791e8b597a1532e506467f17f4ba916045e181b",
     "push_verified_at": "2026-12-07T23:52:15+07:00",
-    "verification_note": "The ancestor above was observed on the remote branch before this publication record was committed. The containing commit and remote branch HEAD are verified again after the final push."
+    "verification_note": "The ancestor above was observed on the remote branch before this publication record was committed. The containing commit and remote branch HEAD are verified again after the final push.",
+    "integrated_from_branch": "feat/tv-b-c2-pipeline",
+    "tv_b_commit": "143a1f0cc7864eff8381f03562c73cac454974b5",
+    "main_merge_commit": "8cd3019a2de65b667a503dc7409b294bbac92daf",
+    "tag": "day21-submission",
+    "tag_target": "the containing release commit on main; verified after atomic push"
   },
   "reference_note": "Original human TV-D decisions plus direct local source review by Codex for TV-B; new findings not signed as Chung. No original LaPa labels, hidden gold or renderer used."
 }
