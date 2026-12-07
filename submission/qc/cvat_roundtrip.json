@@ -1,0 +1,27 @@
+{
+  "accepted": true,
+  "method": "import saved on local scoped CVAT tasks, read back, task-level export, clean account metadata, normalize semantic comparison against reviewed proposal",
+  "exports_sha256": {
+    "day21-g03-landmark-g03-c3.zip": "aeb2fd0519982fbc92242a80cb5a6e725896784980322f8fac0eb5bdc235fd13",
+    "day21-g03-state-g03-c3.zip": "f55ddf65dcbb1786eaf9ddc46d5fcca9dd6b2a40ed467d90bc4245725535d372"
+  },
+  "candidate_labels_match_saved_exports": true,
+  "raw_inputs_preserved": true,
+  "no_before_change": true,
+  "check": {
+    "blocker": 0,
+    "error": 0,
+    "review": 2
+  },
+  "tasks": [
+    {
+      "name": "day21-g03-state-g03-c3",
+      "size": 480
+    },
+    {
+      "name": "day21-g03-landmark-g03-c3",
+      "size": 4
+    }
+  ],
+  "note": "Task IDs and raw server exports remain in local ignored workspace. Both active c3 exports contain verified task names and need no assignments mapping."
+}

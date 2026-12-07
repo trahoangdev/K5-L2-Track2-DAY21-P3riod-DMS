@@ -1,0 +1,49 @@
+{
+  "before": {
+    "decision": "Rework (batch)",
+    "reasons": [
+      "systemic error found: A_landmark_points"
+    ],
+    "rates": {
+      "A_state_frames": {
+        "n": 1429,
+        "confirmed_errors": 19,
+        "rate": 0.013296011196641007
+      },
+      "A_landmark_points": {
+        "n": 600,
+        "confirmed_errors": 135,
+        "rate": 0.225
+      },
+      "B_events": {
+        "n": 18,
+        "confirmed_errors": 2,
+        "rate": 0.1111111111111111
+      }
+    }
+  },
+  "after": {
+    "decision": "Release",
+    "reasons": [
+      "every layer <= 5%, no unresolved critical/systemic issue, review complete"
+    ],
+    "rates": {
+      "A_state_frames": {
+        "n": 1429,
+        "confirmed_errors": 0,
+        "rate": 0.0
+      },
+      "A_landmark_points": {
+        "n": 600,
+        "confirmed_errors": 0,
+        "rate": 0.0
+      },
+      "B_events": {
+        "n": 18,
+        "confirmed_errors": 0,
+        "rate": 0.0
+      }
+    },
+    "caveat": "Decision on the checked sample only; not a product/Euro NCAP claim."
+  }
+}
