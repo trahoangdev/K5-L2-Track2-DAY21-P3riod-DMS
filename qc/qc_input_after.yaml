@@ -1,0 +1,58 @@
+# Final c3 structural counts approved by user; image review unfinished.
+layers:
+- name: A_state_frames
+  sample_n: 480
+  confirmed_errors: 19
+- name: A_landmark_points
+  sample_n: 200
+  confirmed_errors: 0
+  systemic: false
+- name: B_events
+  sample_n: 2
+  confirmed_errors: 0
+  critical_unresolved: 0
+permission_ok: true
+reference_ok: false
+guideline_ok: true
+coverage_ok: true
+review_complete: false
+release_max: 0.05
+partial_max: 0.1
+notes:
+- 'SCOPE: Long/TV-C c3 only: g03-c3 video and its 4 landmark images including g03-c3r.
+  This is not group-wide QC.'
+- 'REVIEW BASIS: the user approved the structural sample counts in this chat on 2026-12-07.
+  Visual/image review remains unfinished. Flags are not substituted for confirmed
+  errors.'
+- 'A_state_frames: 480 unique frames checked; count each defective frame once. Before:
+  174-192 (19), 228-254 (27), 296-329 (34), 360-394 (35), total 115; the 19 aggregate-eye
+  mismatches overlap 174-192 and are not added again. After: 174-192 still lacks review_reason
+  for occluded eye states, total 19.'
+- 'A_landmark_points: 4 expected images x 50 point IDs = 200 per stage, including
+  missing IDs. Only user-reviewed missing point IDs are counted here: before 8+16+20+8=52;
+  after 0. Positional errors have not been measured.'
+- 'Before grouping defects affect all 4 images and are recorded separately as systemic=true.
+  They are not multiplied into 200 point errors. After: 4 nonzero groups, 4 driver
+  boxes, 7 skeletons and 50 IDs per image.'
+- 'B_events: 2 exported candidate intervals checked in this stage, including the clip-end
+  interval 472-479. Before has yawn 55-84, eyes_closed 125-139 and partial eyes_closed
+  472-479. Latest after has yawn 55-84 and partial eyes_closed 472-479; 125-139 is
+  event=false.'
+- 'EVENT REVIEW: before 125-139 is the one user-approved duration error (15 frames,
+  below >=16); after has no confirmed event errors in the checked candidates. Missed/extra
+  event accuracy has not been evaluated.'
+- 'FALSE_POSITIVE: EVENT_DURATION-bdbab9a9af, c3 472-479, was adjudicated false_positive
+  by the user in BOTH before and after. Both occurrences contribute 0 confirmed errors
+  and 0 unresolved review flags. This adjudicates the warning; it does not rewrite
+  raw event labels or assert a fully observed positive event.'
+- 'C1 SUPPORTING AGREEMENT (reported by user, not recomputed here): event F1=1.0;
+  state disagreement=0%; landmark within tolerance=143/150 (95.3333%); NME approximately
+  0.00839. The 7 points outside tolerance are disagreements and are not counted as
+  7 QC errors in c3.'
+- 'permission_ok=true: manifest license_id/permission_ref and local educational-use
+  attribution checked. coverage_ok=true covers the defined c3 structural samples only.'
+- 'reference_ok=false and review_complete=false: local visual review of eyelid thresholds,
+  landmark positions, driver-face selection, true boundaries and missed/extra events
+  remains unfinished. Keep Hold; do not claim visual accuracy or full group Release.'
+- 'SOURCE ZIP: day21-g03-landmark-g03-c3.zip; SHA256=6361eef682b18b14655708fc898c32bc9ec68dfa823cb6822c612f6074d930cc'
+- 'SOURCE ZIP: day21-g03-state-g03-c3.zip; SHA256=5ca2184a3bd0307fcaf35bc0307a265be9d805ff52d03d23edb32941d096f33b'
